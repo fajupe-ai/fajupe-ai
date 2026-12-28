@@ -1,16 +1,62 @@
-## Hi there 👋
+<p align="center">
+  <img src="logo-fj-verde-lila-blanco.png" alt="Fabiola Juárez · Personas, datos y bienestar" width="700">
+</p>
 
-<!--
-**fajupe-ai/fajupe-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Psicología organizacional, datos y tecnología</h1>
 
-Here are some ideas to get you started:
+<p align="center"><strong>Employee Experience · People Analytics · Desarrollo Organizacional · HR Tech</strong></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><em>Co-desarrollo ambientes organizacionales más humanos y productivos</em></p>
+
+<p align="center">
+  <a href="https://fabiola-juarez-consultoria.aquaticmouse2.chatgpt.site">Conoce mi página profesional</a>
+</p>
+
+---
+
+## Acerca de mí
+
+Soy Fabiola Juárez, psicóloga organizacional y consultora independiente. Integro la escucha activa de las personas, el análisis de datos y la tecnología para acompañar a las organizaciones en la toma de decisiones, el desarrollo de sus equipos y la transformación de la experiencia del colaborador.
+
+Mi enfoque combina la perspectiva humana y el rigor metodológico con la implementación de soluciones digitales de Recursos Humanos.
+
+## Áreas de especialidad
+
+| Especialidad | Mi enfoque |
+| --- | --- |
+| Employee Experience | Employee Listening, clima, cultura, engagement y journeys. |
+| People Analytics | Indicadores de talento, dashboards, segmentación y análisis de resultados. |
+| Desarrollo Organizacional | Diagnóstico, gestión del cambio y acompañamiento a equipos. |
+| Evaluación de desempeño | Diseño e implementación de evaluaciones y modelos de competencias. |
+| Bienestar organizacional | Factores de riesgo psicosocial, NOM-035 y cultura de bienestar. |
+| HR Tech | Implementación de soluciones SaaS, integraciones HRIS, Customer Success e IA aplicada a RRHH. |
+
+## Portafolio en desarrollo
+
+En este espacio compartiré proyectos, metodologías y demos elaborados para mostrar aplicaciones prácticas de mis especialidades:
+
+- **Employee Experience:** dashboard de escucha y experiencia del colaborador.
+- **People Analytics:** análisis de indicadores de talento y visualización de datos.
+- **Evaluación de desempeño:** modelos y reportes de competencias.
+- **Bienestar y NOM-035:** diagnóstico y visualización de factores de riesgo psicosocial.
+- **HR Tech:** flujos de implementación, integración y gestión de proyectos digitales.
+
+Las demostraciones utilizarán datos ficticios o anonimizados, con respeto a la confidencialidad de las organizaciones y las personas.
+
+## Formación y herramientas
+
+- Certificaciones y formación en People Analytics Manager y Desarrollo Organizacional.
+- Psicología organizacional, psicometría, metodologías de investigación y gestión del cambio.
+- QuestionPro EX, Excel, SPSS, Miro y herramientas de visualización y análisis de datos.
+
+## Open to opportunities
+
+Disponible para oportunidades laborales, colaboración y proyectos de consultoría en **Employee Experience, People Analytics, Desarrollo Organizacional y Customer Success en HR Tech**.
+
+---
+
+### Professional summary (EN)
+
+Organizational psychologist and independent consultant based in Mexico City. I combine employee listening, people analytics, organizational development and HR technology to help organizations make informed, people-centered decisions.
+
+[Conoce mis servicios y contacta conmigo](https://fabiola-juarez-consultoria.aquaticmouse2.chatgpt.site)
