@@ -29,7 +29,7 @@ Mi enfoque combina la perspectiva humana y el rigor metodológico con la impleme
 | Desarrollo Organizacional | Diagnóstico, gestión del cambio y acompañamiento a equipos. |
 | Evaluación de desempeño | Diseño e implementación de evaluaciones y modelos de competencias. |
 | Bienestar organizacional | Factores de riesgo psicosocial, NOM-035 y cultura de bienestar. |
-| HR Tech | Implementación de soluciones SaaS, integraciones HRIS, Customer Success e IA aplicada a RRHH. |
+| HR Tech | Implementación y configuración funcional de soluciones SaaS, gestión de datos y plantillas de personal en QuestionPro EX, Customer Success e IA aplicada a RRHH. |
 
 ## Portafolio de proyectos
 
@@ -37,7 +37,7 @@ Mi enfoque combina la perspectiva humana y el rigor metodológico con la impleme
 
 - [**Employee Experience y People Analytics**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/01-employee-experience.md): dashboard de experiencia, indicadores y segmentación.
 - [**Evaluación de desempeño 90°**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/02-evaluacion-90.md): modelo de competencias y cálculo por perfil.
-- [**Implementación HRIS**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/03-integracion-hris.md): diseño de integración, mapeo y validación.
+- [**Configuración de plantillas de personal en QuestionPro EX**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/03-configuracion-plantillas-personal.md): limpieza de datos, configuración de campos y plantillas, carga, revisión y pilotos.
 - [**NOM-035**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/04-nom035.md): diagnóstico y acompañamiento organizacional.
 
 Los casos se han anonimizado y las demos usan datos sintéticos; no se han publicado archivos ni datos de clientes.
