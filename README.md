@@ -42,6 +42,15 @@ Mi enfoque combina la perspectiva humana y el rigor metodológico con la impleme
 
 Los casos se han anonimizado y las demos usan datos sintéticos; no se han publicado archivos ni datos de clientes.
 
+### Ejemplos de entregables y materiales de capacitación
+
+[**Explorar las cinco muestras profesionales**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/05-ejemplos-entregables-y-capacitacion.md)
+
+- **NOM-035:** informe ejecutivo de resultados e informe por centro de trabajo.
+- **Entrevista por competencias:** presentación del taller, ejercicio para participantes y guía de apoyo con metodología STAR.
+
+Muestras ilustrativas elaboradas con datos y escenarios ficticios. No se incluyen propuestas técnico-económicas, precios ni documentación de clientes.
+
 ## Formación y herramientas
 
 - Certificaciones y formación en People Analytics Manager y Desarrollo Organizacional.
