@@ -9,7 +9,7 @@
 <p align="center"><em>Co-desarrollo ambientes organizacionales más humanos y productivos</em></p>
 
 <p align="center">
-  <a href="https://fabiola-juarez-consultoria.aquaticmouse2.chatgpt.site">Conoce mi página profesional</a>
+  <a href="https://fabiola-juarez-consultoria.aquaticmouse2.chatgpt.site">Conoce mi página profesional</a> · <a href="https://www.linkedin.com/in/fabiolajp/">LinkedIn</a>
 </p>
 
 ---
