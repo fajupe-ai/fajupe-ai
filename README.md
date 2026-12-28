@@ -31,17 +31,16 @@ Mi enfoque combina la perspectiva humana y el rigor metodológico con la impleme
 | Bienestar organizacional | Factores de riesgo psicosocial, NOM-035 y cultura de bienestar. |
 | HR Tech | Implementación de soluciones SaaS, integraciones HRIS, Customer Success e IA aplicada a RRHH. |
 
-## Portafolio en desarrollo
+## Portafolio de proyectos
 
-En este espacio compartiré proyectos, metodologías y demos elaborados para mostrar aplicaciones prácticas de mis especialidades:
+[**Explorar mis casos de estudio y demostraciones**](https://github.com/fajupe-ai/portafolio-proyectos)
 
-- **Employee Experience:** dashboard de escucha y experiencia del colaborador.
-- **People Analytics:** análisis de indicadores de talento y visualización de datos.
-- **Evaluación de desempeño:** modelos y reportes de competencias.
-- **Bienestar y NOM-035:** diagnóstico y visualización de factores de riesgo psicosocial.
-- **HR Tech:** flujos de implementación, integración y gestión de proyectos digitales.
+- [**Employee Experience y People Analytics**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/01-employee-experience.md): dashboard de experiencia, indicadores y segmentación.
+- [**Evaluación de desempeño 90°**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/02-evaluacion-90.md): modelo de competencias y cálculo por perfil.
+- [**Implementación HRIS**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/03-integracion-hris.md): diseño de integración, mapeo y validación.
+- [**NOM-035**](https://github.com/fajupe-ai/portafolio-proyectos/blob/main/04-nom035.md): diagnóstico y acompañamiento organizacional.
 
-Las demostraciones utilizarán datos ficticios o anonimizados, con respeto a la confidencialidad de las organizaciones y las personas.
+Los casos se han anonimizado y las demos usan datos sintéticos; no se han publicado archivos ni datos de clientes.
 
 ## Formación y herramientas
 
